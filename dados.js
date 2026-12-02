@@ -426,7 +426,7 @@ window.KIT = {
     {
      "label": "Book One · página 6",
      "file": "arquivos/pecas/livro-book-one-pagina-06.png",
-     "size": "904 KB",
+     "size": "990 KB",
      "ext": "PNG",
      "preview": "preview/pecas/livro-book-one-pagina-06.webp",
      "dims": "2480 × 3508 px",
@@ -435,7 +435,7 @@ window.KIT = {
     {
      "label": "Book One · página 7",
      "file": "arquivos/pecas/livro-book-one-pagina-07.png",
-     "size": "558 KB",
+     "size": "569 KB",
      "ext": "PNG",
      "preview": "preview/pecas/livro-book-one-pagina-07.webp",
      "dims": "2480 × 3508 px",
@@ -480,7 +480,7 @@ window.KIT = {
    ],
    "zip": {
     "file": "zips/blooming-pecas.zip",
-    "size": "7,1 MB"
+    "size": "7,2 MB"
    }
   },
   {
