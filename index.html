@@ -122,6 +122,15 @@
     background: var(--creme); color: var(--verde); transition: background .15s, color .15s;
   }
   .dl:hover { background: var(--amarelo); }
+  .card .formatos { display: flex; gap: 8px; padding: 0 14px 14px 16px; }
+  .fmt {
+    flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; text-decoration: none;
+    font: 700 13.5px/1 "neulis-cursive", system-ui, sans-serif; padding: 10px 8px; border-radius: 999px;
+    background: var(--creme); color: var(--verde); transition: background .15s;
+  }
+  .fmt:hover { background: var(--amarelo); }
+  .fmt svg { width: 15px; height: 15px; flex: none; }
+  .fmt small { font-weight: 400; opacity: .65; font-size: 11.5px; }
   .dl svg { width: 19px; height: 19px; }
 
   /* Identidade */
@@ -193,6 +202,7 @@
   .lb .palco img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
   .lb .palco.creme img { background: repeating-conic-gradient(#fff 0 25%, #ece6d9 0 50%) 0 0 / 26px 26px; padding: 6%; }
   .lb .palco.verde img { background: repeating-conic-gradient(#1F3B2D 0 25%, #2b4a3a 0 50%) 0 0 / 26px 26px; padding: 6%; }
+  .lb .barra [hidden] { display: none; }
   .lb .barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; color: var(--creme); }
   .lb .barra .nome { font-weight: 700; }
   .lb .barra .meta { opacity: .7; font-size: 14px; }
@@ -283,7 +293,11 @@
     <span class="nome" id="lb-nome"></span><span class="meta" id="lb-meta"></span>
     <a class="btn btn-amarelo" id="lb-dl" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-      Baixar original
+      <span id="lb-dl-txt">Baixar original</span>
+    </a>
+    <a class="btn btn-amarelo" id="lb-svg" download hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+      Baixar SVG
     </a>
   </div>
   <button class="x" id="lb-x" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -329,10 +343,14 @@
         <img src="${it.preview}" alt="${esc(it.label)}" loading="lazy" decoding="async">
         ${tag ? `<span class="tag">${tag}</span>` : ''}
       </button>
-      <div class="info">
+      ${it.svg ? `<div class="info"><div class="txt"><strong>${esc(it.label)}</strong><span>${esc(meta)}</span></div></div>
+      <div class="formatos">
+        <a class="fmt" href="${it.file}" download aria-label="Baixar ${esc(it.label)} em PNG">${ICON_DL} PNG</a>
+        <a class="fmt" href="${it.svg.file}" download aria-label="Baixar ${esc(it.label)} em SVG">${ICON_DL} SVG</a>
+      </div>` : `<div class="info">
         <div class="txt"><strong>${esc(it.label)}</strong><span>${esc(meta)}</span></div>
         <a class="dl" href="${it.file}" download aria-label="Baixar ${esc(it.label)}">${ICON_DL}</a>
-      </div>
+      </div>`}
     </article>`;
   }
 
@@ -447,6 +465,9 @@
     document.getElementById('lb-nome').textContent = it.label;
     document.getElementById('lb-meta').textContent = [tipo(it), it.dims, it.size].filter(Boolean).join(' · ');
     document.getElementById('lb-dl').href = it.file;
+    const sv = document.getElementById('lb-svg');
+    sv.hidden = !it.svg; if (it.svg) sv.href = it.svg.file;
+    document.getElementById('lb-dl-txt').textContent = it.svg ? 'Baixar PNG' : 'Baixar original';
     lb.classList.add('aberto'); document.body.style.overflow = 'hidden';
   }
   function fechar() { lb.classList.remove('aberto'); document.body.style.overflow = ''; }

@@ -3,7 +3,7 @@ window.KIT = {
   {
    "id": "logos",
    "title": "Logotipos",
-   "desc": "Todos em PNG com fundo transparente, em alta resolução. Use as versões verdes sobre fundos claros e as amarelas/creme sobre fundos escuros.",
+   "desc": "Todos em PNG com fundo transparente e em SVG (vetor), que pode ser ampliado sem perder qualidade. Use as versões verdes sobre fundos claros e as amarelas/creme sobre fundos escuros.",
    "items": [
     {
      "label": "Símbolo girassol",
@@ -13,7 +13,11 @@ window.KIT = {
      "preview": "preview/logos/simbolo-girassol.webp",
      "dims": "815 × 816 px",
      "ratio": 0.9988,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/logos/simbolo-girassol.svg",
+      "size": "11 KB"
+     }
     },
     {
      "label": "Circular · verde",
@@ -23,7 +27,11 @@ window.KIT = {
      "preview": "preview/logos/logo-circular-verde.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/logos/logo-circular-verde.svg",
+      "size": "23 KB"
+     }
     },
     {
      "label": "Circular · amarelo",
@@ -33,7 +41,11 @@ window.KIT = {
      "preview": "preview/logos/logo-circular-amarelo.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-circular-amarelo.svg",
+      "size": "23 KB"
+     }
     },
     {
      "label": "Circular · creme",
@@ -43,7 +55,11 @@ window.KIT = {
      "preview": "preview/logos/logo-circular-creme.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-circular-creme.svg",
+      "size": "23 KB"
+     }
     },
     {
      "label": "Empilhado · verde",
@@ -53,7 +69,11 @@ window.KIT = {
      "preview": "preview/logos/logo-empilhado-verde.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/logos/logo-empilhado-verde.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Empilhado · amarelo",
@@ -63,7 +83,11 @@ window.KIT = {
      "preview": "preview/logos/logo-empilhado-amarelo.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-empilhado-amarelo.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Empilhado · creme",
@@ -73,7 +97,11 @@ window.KIT = {
      "preview": "preview/logos/logo-empilhado-creme.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-empilhado-creme.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Horizontal · verde",
@@ -83,7 +111,11 @@ window.KIT = {
      "preview": "preview/logos/logo-horizontal-verde.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/logos/logo-horizontal-verde.svg",
+      "size": "11 KB"
+     }
     },
     {
      "label": "Horizontal · amarelo",
@@ -93,7 +125,11 @@ window.KIT = {
      "preview": "preview/logos/logo-horizontal-amarelo.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-horizontal-amarelo.svg",
+      "size": "11 KB"
+     }
     },
     {
      "label": "Horizontal · creme",
@@ -103,12 +139,16 @@ window.KIT = {
      "preview": "preview/logos/logo-horizontal-creme.webp",
      "dims": "1000 × 1000 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/logos/logo-horizontal-creme.svg",
+      "size": "11 KB"
+     }
     }
    ],
    "zip": {
     "file": "zips/blooming-logos.zip",
-    "size": "623 KB"
+    "size": "688 KB"
    }
   },
   {
@@ -206,7 +246,7 @@ window.KIT = {
   {
    "id": "personagens",
    "title": "Personagem",
-   "desc": "O mascote girassol em três poses, com fundo transparente.",
+   "desc": "O mascote girassol em três poses, em PNG transparente e SVG (vetor).",
    "items": [
     {
      "label": "Andando",
@@ -216,7 +256,11 @@ window.KIT = {
      "preview": "preview/personagens/personagem-andando.webp",
      "dims": "891 × 1175 px",
      "ratio": 0.7583,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/personagens/personagem-andando.svg",
+      "size": "20 KB"
+     }
     },
     {
      "label": "Sentado",
@@ -226,7 +270,11 @@ window.KIT = {
      "preview": "preview/personagens/personagem-sentado.webp",
      "dims": "816 × 1188 px",
      "ratio": 0.6869,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/personagens/personagem-sentado.svg",
+      "size": "17 KB"
+     }
     },
     {
      "label": "Paz e amor",
@@ -236,18 +284,22 @@ window.KIT = {
      "preview": "preview/personagens/personagem-paz-e-amor.webp",
      "dims": "4759 × 4917 px",
      "ratio": 0.9679,
-     "bg": "creme"
+     "bg": "creme",
+     "svg": {
+      "file": "arquivos/personagens/personagem-paz-e-amor.svg",
+      "size": "17 KB"
+     }
     }
    ],
    "zip": {
     "file": "zips/blooming-personagens.zip",
-    "size": "759 KB"
+    "size": "780 KB"
    }
   },
   {
    "id": "expressoes",
    "title": "Expressões",
-   "desc": "Oito carinhas do girassol para posts, stickers e materiais didáticos.",
+   "desc": "Oito carinhas do girassol para posts, stickers e materiais didáticos, em PNG transparente e SVG (vetor).",
    "items": [
     {
      "label": "Apaixonado",
@@ -257,7 +309,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-apaixonado.webp",
      "dims": "815 × 816 px",
      "ratio": 0.9988,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-apaixonado.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Beijinho",
@@ -267,7 +323,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-beijinho.webp",
      "dims": "816 × 815 px",
      "ratio": 1.0012,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-beijinho.svg",
+      "size": "12 KB"
+     }
     },
     {
      "label": "Gargalhada",
@@ -277,7 +337,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-gargalhada.webp",
      "dims": "816 × 816 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-gargalhada.svg",
+      "size": "11 KB"
+     }
     },
     {
      "label": "Delícia",
@@ -287,7 +351,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-delicia.webp",
      "dims": "816 × 816 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-delicia.svg",
+      "size": "11 KB"
+     }
     },
     {
      "label": "Óculos escuros",
@@ -297,7 +365,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-oculos-escuros.webp",
      "dims": "816 × 816 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-oculos-escuros.svg",
+      "size": "15 KB"
+     }
     },
     {
      "label": "Assobiando",
@@ -307,7 +379,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-assobiando.webp",
      "dims": "816 × 816 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-assobiando.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Olhos de estrela",
@@ -317,7 +393,11 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-olhos-de-estrela.webp",
      "dims": "815 × 816 px",
      "ratio": 0.9988,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-olhos-de-estrela.svg",
+      "size": "13 KB"
+     }
     },
     {
      "label": "Brilhando",
@@ -327,12 +407,16 @@ window.KIT = {
      "preview": "preview/expressoes/expressao-brilhando.webp",
      "dims": "816 × 816 px",
      "ratio": 1.0,
-     "bg": "verde"
+     "bg": "verde",
+     "svg": {
+      "file": "arquivos/expressoes/expressao-brilhando.svg",
+      "size": "14 KB"
+     }
     }
    ],
    "zip": {
     "file": "zips/blooming-expressoes.zip",
-    "size": "620 KB"
+    "size": "652 KB"
    }
   },
   {
@@ -828,6 +912,6 @@ window.KIT = {
  },
  "essencial": {
   "file": "zips/blooming-kit-essencial.zip",
-  "size": "3,3 MB"
+  "size": "3,4 MB"
  }
 };
