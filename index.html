@@ -7,9 +7,9 @@
 <meta name="description" content="Arquivos finais do rebranding da Blooming Languages: logotipos, personagem, expressões, peças, mockups, vídeo e apresentação.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/webp" href="preview/logos/simbolo-girassol.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://use.typekit.net" crossorigin>
+<!-- Fontes oficiais da marca via Adobe Fonts (projeto web "Blooming Brand Kit") -->
+<link rel="stylesheet" href="https://use.typekit.net/pep4wzy.css">
 <style>
   :root {
     --amarelo: #EAA108;
@@ -27,19 +27,19 @@
   html { scroll-behavior: smooth; scroll-padding-top: 76px; }
   body {
     margin: 0; background: var(--creme); color: var(--verde);
-    font: 400 16px/1.55 "DM Sans", system-ui, sans-serif;
+    font: 400 16px/1.6 "neulis-cursive", system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
   img { display: block; max-width: 100%; }
   a { color: inherit; }
   .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
-  .kicker { font: 400 15px/1 "Bebas Neue", sans-serif; letter-spacing: .14em; color: var(--amarelo); }
-  h1, h2, h3 { font-family: "Fredoka", "DM Sans", sans-serif; margin: 0; letter-spacing: -.01em; }
+  .kicker { font: 400 17px/1 "bebas-neue-pro", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: .12em; color: var(--amarelo); }
+  h1, h2, h3 { font-family: "neulis-cursive", system-ui, sans-serif; font-weight: 700; margin: 0; letter-spacing: -.01em; }
 
   /* Botões */
   .btn {
     display: inline-flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer;
-    font: 700 15px/1 "DM Sans", sans-serif; border: 0; border-radius: 999px; padding: 14px 22px;
+    font: 700 15px/1 "neulis-cursive", system-ui, sans-serif; border: 0; border-radius: 999px; padding: 14px 22px;
     transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
   }
   .btn:hover { transform: translateY(-1px); }
@@ -88,7 +88,7 @@
   .cab { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; margin-bottom: 28px; }
   .cab h2 { font-size: clamp(30px, 4vw, 42px); line-height: 1.05; margin-top: 10px; }
   .cab p { margin: 10px 0 0; color: var(--texto-2); max-width: 620px; }
-  .cont { font: 400 15px/1 "Bebas Neue", sans-serif; letter-spacing: .1em; color: var(--texto-2); margin-left: 6px; }
+  .cont { font: 400 17px/1 "bebas-neue-pro", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-2); margin-left: 6px; }
 
   .grade { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
   .grade.larga { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
@@ -109,7 +109,7 @@
   .card .vis.conter { padding: 9%; }
   .card .vis.conter img { object-fit: contain; filter: drop-shadow(0 8px 14px rgba(31, 59, 45, .18)); }
   .card .vis .tag {
-    position: absolute; top: 12px; left: 12px; font: 400 13px/1 "Bebas Neue", sans-serif; letter-spacing: .08em;
+    position: absolute; top: 12px; left: 12px; font: 600 14px/1 "bebas-neue-pro", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: .06em;
     background: var(--amarelo); color: var(--verde); padding: 6px 9px 5px; border-radius: 6px;
   }
   .card .info { display: flex; align-items: center; gap: 12px; padding: 14px 14px 14px 16px; margin-top: auto; }
@@ -134,13 +134,20 @@
   .cor:hover { transform: scale(1.02); }
   .cor.grande { grid-column: span 2; grid-row: span 2; }
   .cor.largo { grid-column: span 2; }
-  .cor b { font: 400 22px/1 "Bebas Neue", sans-serif; letter-spacing: .06em; }
+  .cor b { font: 600 24px/1 "bebas-neue-pro", "Arial Narrow", sans-serif; letter-spacing: .05em; }
   .cor small { font-size: 12.5px; opacity: .8; margin-top: 4px; }
   .cor .copiado { position: absolute; top: 12px; right: 12px; font-size: 12px; font-weight: 700; opacity: 0; transition: opacity .2s; }
   .cor.ok .copiado { opacity: 1; }
   .tipos { display: grid; gap: 10px; }
   .tipo { background: #fff; border-radius: 14px; padding: 22px 24px; box-shadow: 0 0 0 1px var(--linha); }
-  .tipo .amostra { width: 100%; border-radius: 10px; margin: 12px 0 12px; background: var(--verde); }
+  .tipo .amostra { border-radius: 10px; margin: 12px 0; background: var(--verde); color: var(--amarelo); padding: 18px 20px; overflow-wrap: anywhere; }
+  .tipo .amostra .nome { font-size: 40px; line-height: 1.05; }
+  .tipo .amostra .abc { font-size: 15px; letter-spacing: .08em; margin-top: 8px; opacity: .95; }
+  .tipo .amostra.n { font-family: "neulis-cursive", sans-serif; font-weight: 700; }
+  .tipo .amostra.n .abc { font-weight: 500; }
+  .tipo .amostra.b { font-family: "bebas-neue-pro", sans-serif; color: var(--creme); }
+  .tipo .amostra.b .nome { font-size: 52px; }
+  .tipo .amostra.b .abc { font-size: 18px; letter-spacing: .12em; }
   .tipo p { margin: 0; color: var(--texto-2); font-size: 14px; }
   .tipo a { font-weight: 700; color: var(--verde); }
   .dica { margin-top: 14px; font-size: 13px; color: var(--texto-2); }
@@ -348,12 +355,12 @@
         <div class="tipos">
           <div class="tipo">
             <div class="kicker">Fonte principal · títulos e logo</div>
-            <img class="amostra" src="preview/identidade/fonte-neulis.webp" alt="Amostra da fonte Neulis Cursive" loading="lazy">
+            <div class="amostra n"><div class="nome">Neulis Cursive</div><div class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div></div>
             <p>Atual, sóbria e com personalidade. Disponível no <a href="https://fonts.adobe.com/fonts/neulis-cursive" target="_blank" rel="noopener">Adobe Fonts</a>.</p>
           </div>
           <div class="tipo">
             <div class="kicker">Fonte de apoio · textos curtos e destaques</div>
-            <img class="amostra" src="preview/identidade/fonte-bebas.webp" alt="Amostra da fonte Bebas Neue Pro" loading="lazy">
+            <div class="amostra b"><div class="nome">Bebas Neue Pro</div><div class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz 0123456789</div></div>
             <p>Traços retos e condensados, para hierarquia e legibilidade. Disponível no <a href="https://fonts.adobe.com/fonts/bebas-neue-pro" target="_blank" rel="noopener">Adobe Fonts</a>.</p>
           </div>
         </div>
