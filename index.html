@@ -177,7 +177,11 @@
   footer .wrap { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; padding-top: 56px; padding-bottom: 56px; }
   footer h3 { font-size: 30px; line-height: 1.1; max-width: 520px; }
   footer p { margin: 10px 0 0; color: rgba(250, 246, 238, .72); max-width: 520px; }
-  footer img { width: 120px; }
+  footer .simbolo { width: 120px; }
+  footer .credito { border-top: 1px solid rgba(250, 246, 238, .14); }
+  footer .credito .wrap { justify-content: center; gap: 14px; padding-top: 26px; padding-bottom: 30px; }
+  footer .credito span { font: 400 17px/1 "bebas-neue-pro", "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: .12em; color: rgba(250, 246, 238, .7); }
+  footer .credito img { width: 120px; height: auto; }
 
   /* Lightbox */
   .lb {
@@ -263,7 +267,13 @@
       <h3>Que a Blooming floresça cada vez mais.</h3>
       <p>Na dúvida sobre qual versão usar ou se precisar de outro formato, é só chamar. O kit essencial já inclui os vetores para gráfica e sinalização.</p>
     </div>
-    <img src="preview/logos/simbolo-girassol.webp" alt="">
+    <img class="simbolo" src="preview/logos/simbolo-girassol.webp" alt="">
+  </div>
+  <div class="credito">
+    <div class="wrap">
+      <span>Desenvolvido por:</span>
+      <img src="preview/marca/artbrn-creme.png" alt="artbrn" width="369" height="84">
+    </div>
   </div>
 </footer>
 

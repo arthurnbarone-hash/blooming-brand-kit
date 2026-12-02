@@ -417,7 +417,7 @@ window.KIT = {
     {
      "label": "Book One · capa",
      "file": "arquivos/pecas/livro-book-one-capa.png",
-     "size": "457 KB",
+     "size": "189 KB",
      "ext": "PNG",
      "preview": "preview/pecas/livro-book-one-capa.webp",
      "dims": "2480 × 3508 px",
@@ -480,7 +480,7 @@ window.KIT = {
    ],
    "zip": {
     "file": "zips/blooming-pecas.zip",
-    "size": "7,4 MB"
+    "size": "7,1 MB"
    }
   },
   {
