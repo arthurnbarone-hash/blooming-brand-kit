@@ -62,7 +62,6 @@
   .hero .acoes { display: flex; flex-wrap: wrap; gap: 14px; }
   .hero-arte { position: relative; justify-self: center; width: min(420px, 100%); aspect-ratio: 1; }
   .hero-arte .logo { width: 100%; animation: flutua 7s ease-in-out infinite; }
-  .hero-arte .boneco { position: absolute; width: 38%; right: -8%; bottom: -12%; transform: rotate(6deg); }
   @keyframes flutua { 50% { transform: translateY(-10px) rotate(-2deg); } }
   .petala { position: absolute; border-radius: 50%; background: var(--amarelo); opacity: .08; }
   .faixa { height: 14px; background:
@@ -102,8 +101,10 @@
     position: relative; display: grid; place-items: center; padding: 0; border: 0; cursor: zoom-in;
     background: #EFE9DC; aspect-ratio: var(--ar, 1); width: 100%; overflow: hidden;
   }
-  .card .vis.creme { background: var(--creme); padding: 14%; aspect-ratio: 1; }
-  .card .vis.verde { background: var(--verde); padding: 14%; aspect-ratio: 1; }
+  /* xadrez = arquivo com fundo transparente */
+  .card .vis.creme, .card .vis.verde { padding: 14%; aspect-ratio: 1; }
+  .card .vis.creme { background: repeating-conic-gradient(#fff 0 25%, #ece6d9 0 50%) 0 0 / 22px 22px; }
+  .card .vis.verde { background: repeating-conic-gradient(#1F3B2D 0 25%, #2b4a3a 0 50%) 0 0 / 22px 22px; }
   .card .vis img { width: 100%; height: 100%; object-fit: cover; }
   .card .vis.creme img, .card .vis.verde img { object-fit: contain; }
   .card .vis.conter { padding: 9%; }
@@ -186,8 +187,8 @@
   .lb.aberto { display: grid; }
   .lb .palco { display: grid; place-items: center; min-height: 0; }
   .lb .palco img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
-  .lb .palco.creme img { background: var(--creme); padding: 6%; }
-  .lb .palco.verde img { background: var(--verde); padding: 6%; }
+  .lb .palco.creme img { background: repeating-conic-gradient(#fff 0 25%, #ece6d9 0 50%) 0 0 / 26px 26px; padding: 6%; }
+  .lb .palco.verde img { background: repeating-conic-gradient(#1F3B2D 0 25%, #2b4a3a 0 50%) 0 0 / 26px 26px; padding: 6%; }
   .lb .barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; color: var(--creme); }
   .lb .barra .nome { font-weight: 700; }
   .lb .barra .meta { opacity: .7; font-size: 14px; }
@@ -246,7 +247,6 @@
     </div>
     <div class="hero-arte">
       <img class="logo" src="preview/logos/logo-circular-creme.webp" alt="Logo circular Blooming Languages">
-      <img class="boneco" src="preview/personagens/personagem-paz-e-amor.webp" alt="">
     </div>
   </div>
   <div class="faixa"></div>
@@ -305,6 +305,7 @@
     ['pecas', 'Peças'], ['social', 'Social media'], ['mockups', 'Mockups'], ['video', 'Vídeo'], ['apresentacao', 'Apresentação'],
   ];
 
+  const tipo = it => it.bg && it.ext === 'PNG' ? 'PNG transparente' : it.ext;
   const galeria = []; // todos os itens clicáveis, para navegar no lightbox
 
   function card(it, sid, tag, opts = {}) {
@@ -312,7 +313,7 @@
     const bg = (it.bg ? ' ' + it.bg : '') + (opts.conter ? ' conter' : '');
     const arv = opts.ar || (!it.bg && it.ratio);
     const ar = arv ? ` style="--ar:${arv}"` : '';
-    const meta = [it.ext, it.dims, it.size].filter(Boolean).join(' · ');
+    const meta = [tipo(it), it.dims, it.size].filter(Boolean).join(' · ');
     return `<article class="card">
       <button class="vis${bg}"${ar} data-i="${idx}" aria-label="Ampliar ${esc(it.label)}">
         <img src="${it.preview}" alt="${esc(it.label)}" loading="lazy" decoding="async">
@@ -416,7 +417,11 @@
       if (!e.isIntersecting) return;
       links.forEach(a => a.classList.toggle('ativo', a.dataset.id === e.target.id));
       const ativo = links.find(a => a.dataset.id === e.target.id);
-      if (ativo) ativo.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      // centraliza o item ativo só dentro da barra de seções, sem mexer na rolagem da página
+      if (ativo) {
+        const barra = ativo.parentElement;
+        barra.scrollTo({ left: ativo.offsetLeft - (barra.clientWidth - ativo.offsetWidth) / 2, behavior: 'smooth' });
+      }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('section.bloco').forEach(s => obs.observe(s));
@@ -430,7 +435,7 @@
     img.src = it.preview; img.alt = it.label;
     palco.className = 'palco' + (it.bg ? ' ' + it.bg : '');
     document.getElementById('lb-nome').textContent = it.label;
-    document.getElementById('lb-meta').textContent = [it.ext, it.dims, it.size].filter(Boolean).join(' · ');
+    document.getElementById('lb-meta').textContent = [tipo(it), it.dims, it.size].filter(Boolean).join(' · ');
     document.getElementById('lb-dl').href = it.file;
     lb.classList.add('aberto'); document.body.style.overflow = 'hidden';
   }

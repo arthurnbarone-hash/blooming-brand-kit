@@ -3,7 +3,7 @@ window.KIT = {
   {
    "id": "logos",
    "title": "Logotipos",
-   "desc": "PNG com fundo transparente, em alta resolução. Use as versões verdes sobre fundos claros e as amarelas/creme sobre fundos escuros.",
+   "desc": "Todos em PNG com fundo transparente, em alta resolução. Use as versões verdes sobre fundos claros e as amarelas/creme sobre fundos escuros.",
    "items": [
     {
      "label": "Símbolo girassol",
