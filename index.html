@@ -438,6 +438,22 @@
     b.classList.add('ok'); setTimeout(() => b.classList.remove('ok'), 1200);
   }));
 
+  // Sempre abre no topo: ignora âncora no endereço (#secao) e a posição guardada pelo navegador
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  window.scrollTo(0, 0);
+  window.addEventListener('pageshow', () => window.scrollTo(0, 0));
+
+  // Links internos (menu e "Ver apresentação") rolam até a seção sem alterar o endereço
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const alvo = document.getElementById(a.getAttribute('href').slice(1));
+    if (!alvo) return;
+    e.preventDefault();
+    alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
   // Navegação ativa
   const links = [...document.querySelectorAll('#nav a')];
   const obs = new IntersectionObserver(ents => {
