@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blooming Languages · Brand Kit</title>
+<meta name="description" content="Arquivos finais do rebranding da Blooming Languages: logotipos, personagem, expressões, peças, mockups, vídeo e apresentação.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/webp" href="preview/logos/simbolo-girassol.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --amarelo: #EAA108;
+    --amarelo-claro: #FBC439;
+    --verde: #1F3B2D;
+    --verde-medio: #3E5939;
+    --creme: #FAF6EE;
+    --marrom: #2C1310;
+    --preto: #161412;
+    --linha: rgba(31, 59, 45, .14);
+    --texto-2: rgba(31, 59, 45, .72);
+    --raio: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0; background: var(--creme); color: var(--verde);
+    font: 400 16px/1.55 "DM Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+  .kicker { font: 400 15px/1 "Bebas Neue", sans-serif; letter-spacing: .14em; color: var(--amarelo); }
+  h1, h2, h3 { font-family: "Fredoka", "DM Sans", sans-serif; margin: 0; letter-spacing: -.01em; }
+
+  /* Botões */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; text-decoration: none; cursor: pointer;
+    font: 700 15px/1 "DM Sans", sans-serif; border: 0; border-radius: 999px; padding: 14px 22px;
+    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-1px); }
+  .btn:active { transform: translateY(0); }
+  .btn small { font-weight: 500; opacity: .75; }
+  .btn-amarelo { background: var(--amarelo); color: var(--verde); box-shadow: 0 6px 0 -2px #b97f05; }
+  .btn-amarelo:hover { background: var(--amarelo-claro); }
+  .btn-contorno { background: transparent; color: var(--creme); box-shadow: inset 0 0 0 2px rgba(250, 246, 238, .45); }
+  .btn-contorno:hover { box-shadow: inset 0 0 0 2px var(--creme); }
+  .btn-verde { background: var(--verde); color: var(--creme); }
+  .btn-verde:hover { background: var(--verde-medio); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+
+  /* Hero */
+  .hero { background: var(--verde); color: var(--creme); position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; padding-top: 72px; padding-bottom: 88px; }
+  .hero h1 { font-size: clamp(40px, 6vw, 72px); line-height: 1; margin: 18px 0 20px; }
+  .hero h1 span { color: var(--amarelo); }
+  .hero p.lead { font-size: 18px; max-width: 540px; color: rgba(250, 246, 238, .82); margin: 0 0 32px; }
+  .hero .acoes { display: flex; flex-wrap: wrap; gap: 14px; }
+  .hero-arte { position: relative; justify-self: center; width: min(420px, 100%); aspect-ratio: 1; }
+  .hero-arte .logo { width: 100%; animation: flutua 7s ease-in-out infinite; }
+  .hero-arte .boneco { position: absolute; width: 38%; right: -8%; bottom: -12%; transform: rotate(6deg); }
+  @keyframes flutua { 50% { transform: translateY(-10px) rotate(-2deg); } }
+  .petala { position: absolute; border-radius: 50%; background: var(--amarelo); opacity: .08; }
+  .faixa { height: 14px; background:
+      repeating-linear-gradient(90deg, var(--amarelo) 0 14px, var(--amarelo-claro) 14px 28px); }
+
+  /* Navegação */
+  nav.secoes {
+    position: sticky; top: 0; z-index: 20; background: rgba(250, 246, 238, .92);
+    backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px);
+    border-bottom: 1px solid var(--linha);
+  }
+  nav.secoes .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 12px; padding-bottom: 12px; scrollbar-width: none; }
+  nav.secoes .wrap::-webkit-scrollbar { display: none; }
+  nav.secoes a {
+    flex: none; text-decoration: none; font-weight: 500; font-size: 14px; padding: 9px 15px; border-radius: 999px;
+    color: var(--texto-2); transition: background .15s, color .15s;
+  }
+  nav.secoes a:hover { background: rgba(31, 59, 45, .07); color: var(--verde); }
+  nav.secoes a.ativo { background: var(--verde); color: var(--creme); }
+
+  /* Seções */
+  section.bloco { padding: 72px 0 8px; }
+  .cab { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; margin-bottom: 28px; }
+  .cab h2 { font-size: clamp(30px, 4vw, 42px); line-height: 1.05; margin-top: 10px; }
+  .cab p { margin: 10px 0 0; color: var(--texto-2); max-width: 620px; }
+  .cont { font: 400 15px/1 "Bebas Neue", sans-serif; letter-spacing: .1em; color: var(--texto-2); margin-left: 6px; }
+
+  .grade { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .grade.larga { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .card {
+    background: #fff; border-radius: var(--raio); overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 1px 0 var(--linha), 0 0 0 1px var(--linha);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 0 0 1px var(--linha), 0 14px 30px -14px rgba(31, 59, 45, .35); }
+  .card .vis {
+    position: relative; display: grid; place-items: center; padding: 0; border: 0; cursor: zoom-in;
+    background: #EFE9DC; aspect-ratio: var(--ar, 1); width: 100%; overflow: hidden;
+  }
+  .card .vis.creme { background: var(--creme); padding: 14%; aspect-ratio: 1; }
+  .card .vis.verde { background: var(--verde); padding: 14%; aspect-ratio: 1; }
+  .card .vis img { width: 100%; height: 100%; object-fit: cover; }
+  .card .vis.creme img, .card .vis.verde img { object-fit: contain; }
+  .card .vis.conter { padding: 9%; }
+  .card .vis.conter img { object-fit: contain; filter: drop-shadow(0 8px 14px rgba(31, 59, 45, .18)); }
+  .card .vis .tag {
+    position: absolute; top: 12px; left: 12px; font: 400 13px/1 "Bebas Neue", sans-serif; letter-spacing: .08em;
+    background: var(--amarelo); color: var(--verde); padding: 6px 9px 5px; border-radius: 6px;
+  }
+  .card .info { display: flex; align-items: center; gap: 12px; padding: 14px 14px 14px 16px; margin-top: auto; }
+  .card .info .txt { min-width: 0; flex: 1; }
+  .card .info strong { display: block; font-weight: 700; font-size: 15px; line-height: 1.3; }
+  .card .info span { display: block; font-size: 12.5px; color: var(--texto-2); margin-top: 3px; }
+  .dl {
+    flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+    background: var(--creme); color: var(--verde); transition: background .15s, color .15s;
+  }
+  .dl:hover { background: var(--amarelo); }
+  .dl svg { width: 19px; height: 19px; }
+
+  /* Identidade */
+  .ident { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; }
+  .paleta { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 130px; gap: 10px; }
+  .cor {
+    border-radius: 14px; padding: 14px; display: flex; flex-direction: column; justify-content: flex-end;
+    cursor: pointer; border: 0; text-align: left; font: inherit; color: inherit; position: relative;
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .06); transition: transform .15s;
+  }
+  .cor:hover { transform: scale(1.02); }
+  .cor.grande { grid-column: span 2; grid-row: span 2; }
+  .cor.largo { grid-column: span 2; }
+  .cor b { font: 400 22px/1 "Bebas Neue", sans-serif; letter-spacing: .06em; }
+  .cor small { font-size: 12.5px; opacity: .8; margin-top: 4px; }
+  .cor .copiado { position: absolute; top: 12px; right: 12px; font-size: 12px; font-weight: 700; opacity: 0; transition: opacity .2s; }
+  .cor.ok .copiado { opacity: 1; }
+  .tipos { display: grid; gap: 10px; }
+  .tipo { background: #fff; border-radius: 14px; padding: 22px 24px; box-shadow: 0 0 0 1px var(--linha); }
+  .tipo .amostra { width: 100%; border-radius: 10px; margin: 12px 0 12px; background: var(--verde); }
+  .tipo p { margin: 0; color: var(--texto-2); font-size: 14px; }
+  .tipo a { font-weight: 700; color: var(--verde); }
+  .dica { margin-top: 14px; font-size: 13px; color: var(--texto-2); }
+
+  /* Vídeo */
+  .videos { display: grid; grid-template-columns: 1fr minmax(0, 300px); gap: 20px; align-items: start; }
+  .video { background: var(--verde); border-radius: var(--raio); overflow: hidden; color: var(--creme); }
+  .video video { width: 100%; display: block; background: #000; }
+  .video .info { display: flex; align-items: center; gap: 12px; padding: 14px 14px 14px 18px; }
+  .video .info .txt { flex: 1; min-width: 0; }
+  .video .info strong { display: block; font-size: 15px; }
+  .video .info span { font-size: 12.5px; opacity: .7; }
+  .video .dl { background: rgba(250, 246, 238, .1); color: var(--creme); }
+  .video .dl:hover { background: var(--amarelo); color: var(--verde); }
+
+  /* Destaque PDF */
+  .pdf-card {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+    background: var(--amarelo); color: var(--verde); border-radius: var(--raio); padding: 22px 26px; margin-bottom: 20px;
+  }
+  .pdf-card h3 { font-size: 24px; }
+  .pdf-card p { margin: 4px 0 0; opacity: .8; font-size: 14px; }
+
+  /* Rodapé */
+  footer { background: var(--verde); color: var(--creme); margin-top: 96px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; padding-top: 56px; padding-bottom: 56px; }
+  footer h3 { font-size: 30px; line-height: 1.1; max-width: 520px; }
+  footer p { margin: 10px 0 0; color: rgba(250, 246, 238, .72); max-width: 520px; }
+  footer img { width: 120px; }
+
+  /* Lightbox */
+  .lb {
+    position: fixed; inset: 0; z-index: 50; background: rgba(22, 20, 18, .96); display: none;
+    grid-template-rows: 1fr auto; padding: 24px; gap: 16px;
+  }
+  .lb.aberto { display: grid; }
+  .lb .palco { display: grid; place-items: center; min-height: 0; }
+  .lb .palco img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 10px; }
+  .lb .palco.creme img { background: var(--creme); padding: 6%; }
+  .lb .palco.verde img { background: var(--verde); padding: 6%; }
+  .lb .barra { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; color: var(--creme); }
+  .lb .barra .nome { font-weight: 700; }
+  .lb .barra .meta { opacity: .7; font-size: 14px; }
+  .lb .x, .lb .seta {
+    position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 0; cursor: pointer;
+    background: rgba(250, 246, 238, .12); color: var(--creme); display: grid; place-items: center;
+  }
+  .lb .x:hover, .lb .seta:hover { background: rgba(250, 246, 238, .24); }
+  .lb .x { top: 18px; right: 18px; }
+  .lb .seta { top: 50%; margin-top: -24px; }
+  .lb .seta.esq { left: 18px; }
+  .lb .seta.dir { right: 18px; }
+  .lb svg { width: 22px; height: 22px; }
+
+  @media (max-width: 900px) {
+    .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 64px; }
+    .hero-arte { width: min(300px, 80%); order: -1; }
+    .ident, .videos { grid-template-columns: 1fr; }
+    .videos .video:nth-child(2) { max-width: 340px; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 16px; }
+    .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .grade.larga { grid-template-columns: 1fr; }
+    .card .info { padding: 10px 10px 12px 12px; gap: 8px; }
+    .card .info strong { font-size: 13.5px; }
+    .card .info span { font-size: 11.5px; }
+    .dl { width: 36px; height: 36px; }
+    .paleta { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 110px; }
+    .lb .seta { display: none; }
+    .lb { padding: 72px 12px 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="petala" style="width:520px;height:520px;left:-180px;top:-220px"></div>
+  <div class="petala" style="width:300px;height:300px;right:28%;bottom:-200px"></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Brand kit · Entrega final</div>
+      <h1>Blooming <span>Languages</span></h1>
+      <p class="lead">Todos os arquivos do rebranding em um só lugar. Veja cada peça, baixe só o que precisar ou leve o kit completo de uma vez.</p>
+      <div class="acoes">
+        <a class="btn btn-amarelo" id="btn-essencial" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+          Baixar kit essencial <small id="tam-essencial"></small>
+        </a>
+        <a class="btn btn-contorno" href="#apresentacao">Ver apresentação</a>
+      </div>
+    </div>
+    <div class="hero-arte">
+      <img class="logo" src="preview/logos/logo-circular-creme.webp" alt="Logo circular Blooming Languages">
+      <img class="boneco" src="preview/personagens/personagem-paz-e-amor.webp" alt="">
+    </div>
+  </div>
+  <div class="faixa"></div>
+</header>
+
+<nav class="secoes" aria-label="Seções"><div class="wrap" id="nav"></div></nav>
+
+<main id="conteudo"></main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Light up your English!</div>
+      <h3>Que a Blooming floresça cada vez mais.</h3>
+      <p>Na dúvida sobre qual versão usar ou se precisar de outro formato, é só chamar. O kit essencial já inclui os vetores para gráfica e sinalização.</p>
+    </div>
+    <img src="preview/logos/simbolo-girassol.webp" alt="">
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visualização">
+  <div class="palco" id="lb-palco"><img id="lb-img" alt=""></div>
+  <div class="barra">
+    <span class="nome" id="lb-nome"></span><span class="meta" id="lb-meta"></span>
+    <a class="btn btn-amarelo" id="lb-dl" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+      Baixar original
+    </a>
+  </div>
+  <button class="x" id="lb-x" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="seta esq" id="lb-ant" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button class="seta dir" id="lb-prox" aria-label="Próxima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+</div>
+
+<script src="dados.js"></script>
+<script>
+(function () {
+  const K = window.KIT;
+  const ICON_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const sec = id => K.sections.find(s => s.id === id);
+
+  const PALETA = [
+    { hex: '#1F3B2D', nome: 'Verde Blooming', papel: 'Cor principal', txt: '#FAF6EE', grande: true },
+    { hex: '#EAA108', nome: 'Amarelo girassol', papel: 'Cor de destaque', txt: '#1F3B2D', largo: true },
+    { hex: '#FAF6EE', nome: 'Creme', papel: 'Fundos', txt: '#1F3B2D' },
+    { hex: '#FBC439', nome: 'Amarelo claro', papel: 'Apoio', txt: '#1F3B2D' },
+    { hex: '#3E5939', nome: 'Verde folha', papel: 'Apoio', txt: '#FBC439' },
+    { hex: '#2C1310', nome: 'Marrom', papel: 'Contornos', txt: '#FAF6EE' },
+    { hex: '#161412', nome: 'Preto', papel: 'Textos', txt: '#FAF6EE', largo: true },
+  ];
+
+  const ORDEM = [
+    ['logos', 'Logotipos'], ['aplicadas', 'Logos aplicadas'], ['vetores', 'Editáveis'],
+    ['personagens', 'Personagem'], ['expressoes', 'Expressões'], ['identidade', 'Cores e fontes'],
+    ['pecas', 'Peças'], ['social', 'Social media'], ['mockups', 'Mockups'], ['video', 'Vídeo'], ['apresentacao', 'Apresentação'],
+  ];
+
+  const galeria = []; // todos os itens clicáveis, para navegar no lightbox
+
+  function card(it, sid, tag, opts = {}) {
+    const idx = galeria.push(it) - 1;
+    const bg = (it.bg ? ' ' + it.bg : '') + (opts.conter ? ' conter' : '');
+    const arv = opts.ar || (!it.bg && it.ratio);
+    const ar = arv ? ` style="--ar:${arv}"` : '';
+    const meta = [it.ext, it.dims, it.size].filter(Boolean).join(' · ');
+    return `<article class="card">
+      <button class="vis${bg}"${ar} data-i="${idx}" aria-label="Ampliar ${esc(it.label)}">
+        <img src="${it.preview}" alt="${esc(it.label)}" loading="lazy" decoding="async">
+        ${tag ? `<span class="tag">${tag}</span>` : ''}
+      </button>
+      <div class="info">
+        <div class="txt"><strong>${esc(it.label)}</strong><span>${esc(meta)}</span></div>
+        <a class="dl" href="${it.file}" download aria-label="Baixar ${esc(it.label)}">${ICON_DL}</a>
+      </div>
+    </article>`;
+  }
+
+  function cabecalho(kicker, titulo, desc, zip, n) {
+    return `<div class="cab">
+      <div>
+        <div class="kicker">${kicker}</div>
+        <h2>${esc(titulo)}${n ? `<span class="cont">${n} arquivos</span>` : ''}</h2>
+        ${desc ? `<p>${esc(desc)}</p>` : ''}
+      </div>
+      ${zip ? `<a class="btn btn-verde" href="${zip.file}" download>${ICON_DL} Baixar tudo <small>.zip · ${zip.size}</small></a>` : ''}
+    </div>`;
+  }
+
+  function blocoSecao(s, n, opts = {}) {
+    const larga = opts.larga ? ' larga' : '';
+    return `<section class="bloco" id="${s.id}"><div class="wrap">
+      ${cabecalho(String(n).padStart(2, '0'), s.title, s.desc, s.zip, s.items.length)}
+      ${opts.extra || ''}
+      <div class="grade${larga}">${s.items.map(it => card(it, s.id, opts.tag ? opts.tag(it) : '', opts)).join('')}</div>
+    </div></section>`;
+  }
+
+  function blocoIdentidade(n) {
+    const cores = PALETA.map(c => `<button class="cor${c.grande ? ' grande' : ''}${c.largo ? ' largo' : ''}" style="background:${c.hex};color:${c.txt}" data-hex="${c.hex}" aria-label="Copiar ${c.hex}">
+        <span class="copiado">Copiado!</span><b>${c.hex}</b><small>${c.nome} · ${c.papel}</small></button>`).join('');
+    return `<section class="bloco" id="identidade"><div class="wrap">
+      ${cabecalho(String(n).padStart(2, '0'), 'Cores e fontes', 'A paleta oficial e as famílias tipográficas da marca. Clique numa cor para copiar o código.', null)}
+      <div class="ident">
+        <div><div class="paleta">${cores}</div><p class="dica">Para impressão, peça à gráfica a conversão em CMYK a partir destes valores.</p></div>
+        <div class="tipos">
+          <div class="tipo">
+            <div class="kicker">Fonte principal · títulos e logo</div>
+            <img class="amostra" src="preview/identidade/fonte-neulis.webp" alt="Amostra da fonte Neulis Cursive" loading="lazy">
+            <p>Atual, sóbria e com personalidade. Disponível no <a href="https://fonts.adobe.com/fonts/neulis-cursive" target="_blank" rel="noopener">Adobe Fonts</a>.</p>
+          </div>
+          <div class="tipo">
+            <div class="kicker">Fonte de apoio · textos curtos e destaques</div>
+            <img class="amostra" src="preview/identidade/fonte-bebas.webp" alt="Amostra da fonte Bebas Neue Pro" loading="lazy">
+            <p>Traços retos e condensados, para hierarquia e legibilidade. Disponível no <a href="https://fonts.adobe.com/fonts/bebas-neue-pro" target="_blank" rel="noopener">Adobe Fonts</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div></section>`;
+  }
+
+  function blocoVideo(n) {
+    const v = K.videos;
+    const player = x => `<div class="video">
+        <video controls preload="metadata" playsinline poster="${x.ratio === '16/9' ? v.poster : ''}" style="aspect-ratio:${x.ratio}"><source src="${x.file}" type="video/mp4"></video>
+        <div class="info"><div class="txt"><strong>${esc(x.label)}</strong><span>MP4 · ${x.size}</span></div>
+        <a class="dl" href="${x.file}" download aria-label="Baixar vídeo">${ICON_DL}</a></div>
+      </div>`;
+    return `<section class="bloco" id="video"><div class="wrap">
+      ${cabecalho(String(n).padStart(2, '0'), 'Vídeo conceito', 'O manifesto da marca narrado, em versão horizontal e vertical.', null)}
+      <div class="videos">${v.items.map(player).join('')}</div>
+    </div></section>`;
+  }
+
+  // Monta a página
+  let html = '', n = 0;
+  for (const [id] of ORDEM) {
+    n++;
+    if (id === 'identidade') html += blocoIdentidade(n);
+    else if (id === 'video') html += blocoVideo(n);
+    else if (id === 'apresentacao') {
+      const s = sec(id);
+      const extra = `<div class="pdf-card"><div><h3>Apresentação completa em PDF</h3><p>Todas as ${s.items.length} telas em um único arquivo · ${s.pdf.size}</p></div>
+        <a class="btn btn-verde" href="${s.pdf.file}" download>${ICON_DL} Baixar PDF</a></div>`;
+      html += blocoSecao(s, n, { larga: true, extra });
+    } else if (id === 'vetores') html += blocoSecao(sec(id), n, { tag: () => 'AI · vetor' });
+    else if (id === 'mockups') html += blocoSecao(sec(id), n, { larga: true, ar: '4/3' });
+    else if (id === 'pecas') html += blocoSecao(sec(id), n, { ar: '4/5', conter: true });
+    else html += blocoSecao(sec(id), n);
+  }
+  document.getElementById('conteudo').innerHTML = html;
+  document.getElementById('nav').innerHTML = ORDEM.map(([id, nome]) => `<a href="#${id}" data-id="${id}">${nome}</a>`).join('');
+  const ess = document.getElementById('btn-essencial');
+  ess.href = K.essencial.file;
+  document.getElementById('tam-essencial').textContent = '.zip · ' + K.essencial.size;
+
+  // Copiar cor
+  document.querySelectorAll('.cor').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.hex); } catch (e) {}
+    b.classList.add('ok'); setTimeout(() => b.classList.remove('ok'), 1200);
+  }));
+
+  // Navegação ativa
+  const links = [...document.querySelectorAll('#nav a')];
+  const obs = new IntersectionObserver(ents => {
+    ents.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.classList.toggle('ativo', a.dataset.id === e.target.id));
+      const ativo = links.find(a => a.dataset.id === e.target.id);
+      if (ativo) ativo.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('section.bloco').forEach(s => obs.observe(s));
+
+  // Lightbox
+  const lb = document.getElementById('lb'), img = document.getElementById('lb-img'), palco = document.getElementById('lb-palco');
+  let atual = 0;
+  function abrir(i) {
+    atual = (i + galeria.length) % galeria.length;
+    const it = galeria[atual];
+    img.src = it.preview; img.alt = it.label;
+    palco.className = 'palco' + (it.bg ? ' ' + it.bg : '');
+    document.getElementById('lb-nome').textContent = it.label;
+    document.getElementById('lb-meta').textContent = [it.ext, it.dims, it.size].filter(Boolean).join(' · ');
+    document.getElementById('lb-dl').href = it.file;
+    lb.classList.add('aberto'); document.body.style.overflow = 'hidden';
+  }
+  function fechar() { lb.classList.remove('aberto'); document.body.style.overflow = ''; }
+  document.getElementById('conteudo').addEventListener('click', e => {
+    const b = e.target.closest('.vis'); if (b) abrir(+b.dataset.i);
+  });
+  document.getElementById('lb-x').onclick = fechar;
+  document.getElementById('lb-ant').onclick = () => abrir(atual - 1);
+  document.getElementById('lb-prox').onclick = () => abrir(atual + 1);
+  lb.addEventListener('click', e => { if (e.target === lb || e.target === palco) fechar(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('aberto')) return;
+    if (e.key === 'Escape') fechar();
+    if (e.key === 'ArrowLeft') abrir(atual - 1);
+    if (e.key === 'ArrowRight') abrir(atual + 1);
+  });
+})();
+</script>
+</body>
+</html>
